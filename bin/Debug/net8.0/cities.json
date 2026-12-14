@@ -1,0 +1,122 @@
+﻿[
+  {
+    "name": "Київ",
+    "apiName": "Kyiv",
+    "latitude": 50.4501,
+    "longitude": 30.5234
+  },
+  {
+    "name": "Харків",
+    "apiName": "Kharkiv",
+    "latitude": 49.9935,
+    "longitude": 36.2304
+  },
+  {
+    "name": "Одеса",
+    "apiName": "Odesa",
+    "latitude": 46.4825,
+    "longitude": 30.7233
+  },
+  {
+    "name": "Дніпро",
+    "apiName": "Dnipro",
+    "latitude": 48.4647,
+    "longitude": 35.0462
+  },
+  {
+    "name": "Донецьк",
+    "apiName": "Donetsk",
+    "latitude": 48.0159,
+    "longitude": 37.8028
+  },
+  {
+    "name": "Запоріжжя",
+    "apiName": "Zaporizhzhia",
+    "latitude": 47.8388,
+    "longitude": 35.1396
+  },
+  {
+    "name": "Львів",
+    "apiName": "Lviv",
+    "latitude": 49.8397,
+    "longitude": 24.0297
+  },
+  {
+    "name": "Кривий Ріг",
+    "apiName": "Kryvyi Rih",
+    "latitude": 47.9105,
+    "longitude": 33.3918
+  },
+  {
+    "name": "Миколаїв",
+    "apiName": "Mykolaiv",
+    "latitude": 46.9750,
+    "longitude": 31.9946
+  },
+  {
+    "name": "Маріуполь",
+    "apiName": "Mariupol",
+    "latitude": 47.0971,
+    "longitude": 37.5434
+  },
+  {
+    "name": "Луганськ",
+    "apiName": "Luhansk",
+    "latitude": 48.5740,
+    "longitude": 39.3078
+  },
+  {
+    "name": "Вінниця",
+    "apiName": "Vinnytsia",
+    "latitude": 49.2331,
+    "longitude": 28.4682
+  },
+  {
+    "name": "Херсон",
+    "apiName": "Kherson",
+    "latitude": 46.6354,
+    "longitude": 32.6169
+  },
+  {
+    "name": "Полтава",
+    "apiName": "Poltava",
+    "latitude": 49.5883,
+    "longitude": 34.5514
+  },
+  {
+    "name": "Чернігів",
+    "apiName": "Chernihiv",
+    "latitude": 51.4982,
+    "longitude": 31.2893
+  },
+  {
+    "name": "Черкаси",
+    "apiName": "Cherkasy",
+    "latitude": 49.42779,
+    "longitude": 32.00925
+  },
+  {
+    "name": "Суми",
+    "apiName": "Sumy",
+    "latitude": 50.9077,
+    "longitude": 34.7981
+  },
+  {
+    "name": "Житомир",
+    "apiName": "Zhytomyr",
+    "latitude": 50.2547,
+    "longitude": 28.6587
+  },
+  {
+    "name": "Рівне",
+    "apiName": "Rivne",
+    "latitude": 50.6199,
+    "longitude": 26.2516
+  },
+  {
+    "name": "Тернопіль",
+    "apiName": "Ternopil",
+    "latitude": 49.5535,
+    "longitude": 25.5948
+  }
+]

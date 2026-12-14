@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Additional_Task_2lab_2year/1.0.0": {
+        "runtime": {
+          "Additional_Task_2lab_2year.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Additional_Task_2lab_2year/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

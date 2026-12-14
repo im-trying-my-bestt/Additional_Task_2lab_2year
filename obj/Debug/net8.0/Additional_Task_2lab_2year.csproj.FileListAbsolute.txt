@@ -1,0 +1,15 @@
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\obj\Debug\net8.0\Additional_Task_2lab_2year.GeneratedMSBuildEditorConfig.editorconfig
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\obj\Debug\net8.0\Additional_Task_2lab_2year.AssemblyInfoInputs.cache
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\obj\Debug\net8.0\Additional_Task_2lab_2year.AssemblyInfo.cs
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\obj\Debug\net8.0\Additional_Task_2lab_2year.csproj.CoreCompileInputs.cache
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\bin\Debug\net8.0\Additional_Task_2lab_2year.exe
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\bin\Debug\net8.0\Additional_Task_2lab_2year.deps.json
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\bin\Debug\net8.0\Additional_Task_2lab_2year.runtimeconfig.json
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\bin\Debug\net8.0\Additional_Task_2lab_2year.dll
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\bin\Debug\net8.0\Additional_Task_2lab_2year.pdb
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\obj\Debug\net8.0\Additional_Task_2lab_2year.dll
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\obj\Debug\net8.0\refint\Additional_Task_2lab_2year.dll
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\obj\Debug\net8.0\Additional_Task_2lab_2year.pdb
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\obj\Debug\net8.0\Additional_Task_2lab_2year.genruntimeconfig.cache
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\obj\Debug\net8.0\ref\Additional_Task_2lab_2year.dll
+D:\2 course (year)\1 sem\оопрограмування\2 лабораторна\Additional_Task_2lab_2year\bin\Debug\net8.0\cities.json
